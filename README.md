@@ -13,7 +13,8 @@ I am a Data Analyst with over 3 years of experience in Business Intelligence and
 
 ---
 
-🛠️ Tech Stack
+### 🛠️ Tech Stack
+
 👨‍💻 Programming Languages
 <p align="left"> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/> </p>
 🌐 Web Development
@@ -52,7 +53,7 @@ I am a Data Analyst with over 3 years of experience in Business Intelligence and
 
 ---
 
-# 📊 GitHub Stats:
+### 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=Arshawon&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=Arshawon&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Arshawon&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
