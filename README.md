@@ -1,3 +1,115 @@
+<h1 align="center">Hi 👋, I'm MD Asif Reza Shawon</h1>
+<h3 align="center">Data Analyst | Business Intelligence | SQL & Python</h3>
+
+<p align="center">
+📍 Dhaka, Bangladesh
+</p>
+
+---
+
+### 👨‍💻 About Me
+
+- 🔍 Data Analyst with **3+ years of experience** in Business Intelligence & Reporting  
+- 📊 Skilled in **SQL, Python, Power BI, Excel, and Data Automation**  
+- ⚙️ Experienced in building **dashboards, ETL pipelines, and KPI reports**  
+- 🚀 Passionate about **data-driven decision-making & operational excellence**  
+- 🎓 B.Sc. in Computer Science & Engineering (AIUB)
+
+---
+
+### 💼 Professional Experience
+
+**Data Analyst – Supti Chemical Company**  
+📅 Feb 2022 – Present  
+- Automated reporting using **Python & SQL**, reducing manual effort by **30%**
+- Built real-time **Power BI & Excel dashboards** for KPI and sales tracking
+- Collaborated with finance & marketing teams to improve business strategies
+- Ensured data quality through validation and documentation
+
+**Teaching Assistant – American International University–Bangladesh**  
+📅 May 2021 – Aug 2021  
+
+---
+
+### 🛠️ Skills & Tools
+
+#### 📊 Data Analytics & BI
+<p align="left">
+<a href="#"><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/></a>
+<a href="#"><img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white"/></a>
+<a href="#"><img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=Microsoft-Excel&logoColor=white"/></a>
+</p>
+
+#### 🧮 Programming & Databases
+<p align="left">
+<a href="#"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/></a>
+<a href="#"><img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white"/></a>
+<a href="#"><img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white"/></a>
+<a href="#"><img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/></a>
+<a href="#"><img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white"/></a>
+</p>
+
+#### ☁️ Cloud & Tools
+<p align="left">
+<a href="#"><img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/></a>
+<a href="#"><img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/></a>
+<a href="#"><img src="https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/></a>
+<a href="#"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/></a>
+</p>
+
+---
+
+### 📂 Featured Projects
+
+- 🚗 **USA Accidents EDA (7.7M Records)**  
+  Python-based exploratory data analysis (2016–2023) focusing on accident trends and safety insights
+
+- 🚘 **Car Sales Dashboard (Power BI)**  
+  Interactive dashboards using **Power Query & DAX** to analyze regional and time-based sales trends
+
+- 🚲 **Bike Sales Analysis (Excel)**  
+  Data cleaning, pivot tables, slicers, and interactive visualizations
+
+- ☕ **Coffee Sales Dashboard (Excel)**  
+  End-to-end sales analysis with KPI-focused reporting
+
+---
+
+### 🌐 Languages & Certifications
+
+- 🇬🇧 English: **IELTS 7 (2025)**
+- 🇧🇩 Bengali: Native
+- 📊 GRE: **327 (2024)**
+
+---
+
+### 📫 Connect With Me
+
+<p align="left">
+<a href="mailto:arshawon73@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+</p>
+
+---
+
+### 📈 GitHub Stats
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight"/>
+</p>
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight"/>
+</p>
+
+---
+
+⭐ *Open to Data Analyst, BI Analyst & Analytics roles (On-site / Remote)*
+
+
+
+
+
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://linkedin.com/in/asif-reza-shawon-786718134) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:arshawon73@gmail.com) 
