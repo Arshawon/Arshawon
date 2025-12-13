@@ -67,4 +67,4 @@ I am a Data Analyst with over 3 years of experience in Business Intelligence and
 ---
 [![](https://visitcount.itsvg.in/api?id=Arshawon&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- ⭐ *Open to Data Analyst, BI Analyst & Analytics roles (On-site / Remote)* -->
+⭐ *Open to Data Analyst, BI Analyst & Analytics roles (On-site / Remote)* 
